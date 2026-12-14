@@ -4,8 +4,8 @@ verify_ssl = true
 name = "pypi"
 
 [packages]
-streamlit = "==1.67.0"
-ollama = "==0.6.3"
+streamlit = "==1.68.0"
+ollama = "==0.6.5"
 llama-index = "==0.14.26"
 llama-index-llms-ollama = "==0.12.0"
 llama-index-llms-openai = "==0.7.10"
@@ -32,13 +32,13 @@ llama-index-core = "==0.14.26"
 fsspec = "==2026.9.0"
 requests = "==2.34.2"
 nltk = "==3.10.4"
-httpx = "==0.28.1"
+httpx = "==0.29.0"
 
 [dev-packages]
 ruff = "==0.17.6"
-black = "==26.10.1"
+black = "==26.12.0"
 pytest = "==9.2.0"
-playwright = "==1.65.2"
+playwright = "==1.65.3"
 
 [requires]
 python_version = "3.13"
